@@ -1,5 +1,5 @@
 {
-  "versao": 47,
+  "versao": 49,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,8 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 19:48:32 · Nogueira🥋: /portfolio",
-    "10/12/2026, 19:54:13 · yas: /portfolio",
     "10/12/2026, 19:54:39 · yas: /portfolio",
     "10/12/2026, 19:55:02 · Diego: /portfolio",
     "10/12/2026, 19:59:23 · alien: /portfolio",
@@ -38,7 +36,9 @@
     "10/12/2026, 20:38:25 · enzo: /bio",
     "10/12/2026, 20:40:53 · enzo: /campo",
     "10/12/2026, 20:41:01 · Anderson: /portfolio",
-    "10/12/2026, 20:41:30 · Zica: /campo"
+    "10/12/2026, 20:41:30 · Zica: /campo",
+    "10/12/2026, 20:42:26 · Anderson: /bio",
+    "10/12/2026, 20:43:13 · Anderson: /campo"
   ],
   "members": [
     {
@@ -297,11 +297,16 @@
       "id": "anderson",
       "nome": "Anderson",
       "cargo": "Membro",
-      "bio": "",
+      "bio": "\"penso, e logo desisto.\"",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
-      "campos": [],
+      "campos": [
+        {
+          "chave": "Signo",
+          "valor": "Câncer"
+        }
+      ],
       "secoes": [],
       "foto": "fotos/49222ba5705f2628.jpg",
       "exemplo": false
