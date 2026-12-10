@@ -1,5 +1,5 @@
 {
-  "versao": 19,
+  "versao": 21,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -26,7 +26,9 @@
     "10/12/2026, 19:41:03 · Mytae: /portfolio",
     "10/12/2026, 19:46:36 · Jyz: /portfolio",
     "10/12/2026, 19:48:32 · Nogueira🥋: /portfolio",
-    "10/12/2026, 19:54:13 · yas: /portfolio"
+    "10/12/2026, 19:54:13 · yas: /portfolio",
+    "10/12/2026, 19:54:39 · yas: /portfolio",
+    "10/12/2026, 19:55:02 · Diego: /portfolio"
   ],
   "members": [
     {
@@ -65,7 +67,7 @@
       "links": [],
       "campos": [],
       "secoes": [],
-      "foto": "fotos/3275267079c87c0a.jpg",
+      "foto": "fotos/32d041901bf4aeb9.jpg",
       "exemplo": false
     },
     {
@@ -144,6 +146,19 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/24b6fbca50237b52.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "diego",
+      "nome": "Diego",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/9cf09ff6f878a8f5.jpg",
       "exemplo": false
     }
   ]
