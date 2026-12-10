@@ -1,5 +1,5 @@
 {
-  "versao": 14,
+  "versao": 15,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -21,7 +21,8 @@
     "10/12/2026, 18:58:30 · Zica: /bio",
     "10/12/2026, 18:58:54 · Mikaely: /portfolio",
     "10/12/2026, 19:03:14 · bOT hades: /bio",
-    "10/12/2026, 19:06:52 · bOT hades: /bio"
+    "10/12/2026, 19:06:52 · bOT hades: /bio",
+    "10/12/2026, 19:11:07 · angel: /portfolio"
   ],
   "members": [
     {
@@ -87,6 +88,19 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/07e9e20df6f17928.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "angel",
+      "nome": "angel",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/18372e57d92608ed.jpg",
       "exemplo": false
     }
   ]
