@@ -1,5 +1,5 @@
 {
-  "versao": 17,
+  "versao": 18,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -24,7 +24,8 @@
     "10/12/2026, 19:06:52 · bOT hades: /bio",
     "10/12/2026, 19:11:07 · angel: /portfolio",
     "10/12/2026, 19:41:03 · Mytae: /portfolio",
-    "10/12/2026, 19:46:36 · Jyz: /portfolio"
+    "10/12/2026, 19:46:36 · Jyz: /portfolio",
+    "10/12/2026, 19:48:32 · Nogueira🥋: /portfolio"
   ],
   "members": [
     {
@@ -129,6 +130,19 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/2ec8141397aa6c54.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "nogueira",
+      "nome": "Nogueira🥋",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/24b6fbca50237b52.jpg",
       "exemplo": false
     }
   ]
