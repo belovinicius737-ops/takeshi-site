@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Takeshi Hub</title>
+<meta name="description" content="Hub oficial do grupo, com portfólios dos membros e o bot Takeshi.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Playfair+Display:wght@500;600&family=Great+Vibes&family=Poppins:wght@400;600&family=Special+Elite&family=Montserrat:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="loader"><div class="onda-load"></div><p>subindo a maré…</p></div>
+<canvas id="fundo" aria-hidden="true"></canvas>
+<header class="topo">
+  <a class="marca" href="#home">TAKESHI<b>HUB</b></a>
+  <nav id="nav" aria-label="Principal">
+    <a href="#home">Início</a><a href="#membros">Membros</a><a href="#galeria">Galeria</a>
+    <a href="#bot">Bot</a><a href="#comandos">Comandos</a><a href="#faq">FAQ</a><a href="#config">Configurar</a>
+  </nav>
+  <button class="icone" id="aparencia" aria-label="Mudar fundo e cores">🎨</button>
+  <button class="icone" id="abrirBusca" aria-label="Busca rápida (Ctrl+K)">⌕</button>
+</header>
+<main id="app" tabindex="-1"></main>
+<footer class="rodape"><span>TAKESHI HUB · o caos também organiza</span><span id="status">modo estático</span></footer>
+<div id="toasts" aria-live="polite"></div>
+<dialog id="modal"></dialog>
+<script src="js/data.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/fundo.js"></script>
+<script src="js/views.js"></script>
+<script src="js/fichas.js"></script>
+<script src="js/modelos.js"></script>
+<script src="js/estilo-ficha.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
