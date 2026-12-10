@@ -1,5 +1,5 @@
 {
-  "versao": 9,
+  "versao": 12,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -16,7 +16,10 @@
     "10/12/2026, 18:46:02 · Zica: /portfolio",
     "10/12/2026, 18:46:03 · Zica: /portfolio",
     "10/12/2026, 18:50:10 · yas: /portfolio",
-    "10/12/2026, 18:54:32 · Mikaely: /portfolio"
+    "10/12/2026, 18:54:32 · Mikaely: /portfolio",
+    "10/12/2026, 18:57:05 · Hanna: /portfolio",
+    "10/12/2026, 18:58:30 · Zica: /bio",
+    "10/12/2026, 18:58:54 · Mikaely: /portfolio"
   ],
   "members": [
     {
@@ -36,7 +39,7 @@
       "id": "zica",
       "nome": "Zica",
       "cargo": "Membro",
-      "bio": "",
+      "bio": "Em terra moderna Taylor Swift é indústria musical",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
@@ -68,7 +71,20 @@
       "links": [],
       "campos": [],
       "secoes": [],
-      "foto": "fotos/d45d903c2e0d1ba3.jpg",
+      "foto": "fotos/55263d22e53817c4.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "hanna",
+      "nome": "Hanna",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/07e9e20df6f17928.jpg",
       "exemplo": false
     }
   ]
