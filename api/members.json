@@ -1,5 +1,5 @@
 {
-  "versao": 49,
+  "versao": 54,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,11 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 19:54:39 · yas: /portfolio",
-    "10/12/2026, 19:55:02 · Diego: /portfolio",
-    "10/12/2026, 19:59:23 · alien: /portfolio",
-    "10/12/2026, 20:03:31 · Mayara: /portfolio",
-    "10/12/2026, 20:03:58 · Nogueira🥋: /portfolio",
     "10/12/2026, 20:05:43 · jota: /portfolio",
     "10/12/2026, 20:11:22 · Alewton: /portfolio",
     "10/12/2026, 20:15:18 · Mytae: /bio",
@@ -38,7 +33,12 @@
     "10/12/2026, 20:41:01 · Anderson: /portfolio",
     "10/12/2026, 20:41:30 · Zica: /campo",
     "10/12/2026, 20:42:26 · Anderson: /bio",
-    "10/12/2026, 20:43:13 · Anderson: /campo"
+    "10/12/2026, 20:43:13 · Anderson: /campo",
+    "10/12/2026, 20:49:53 · Anderson: /portfolio",
+    "10/12/2026, 20:51:36 · Portfólio removido: Mytae",
+    "10/12/2026, 20:51:58 · Zica: /rede",
+    "10/12/2026, 20:51:59 · Zica: /rede",
+    "10/12/2026, 20:51:59 · Zica: /rede"
   ],
   "members": [
     {
@@ -61,7 +61,20 @@
       "bio": "Em terra moderna Taylor Swift é indústria musical",
       "cor": "#ff2a2a",
       "tags": [],
-      "links": [],
+      "links": [
+        {
+          "tipo": "Instagram",
+          "url": "https://www.instagram.com/akazica?jplx=MWVhODJpYm9uOTd2aw=="
+        },
+        {
+          "tipo": "TikTok",
+          "url": "https://www.tiktok.com/@aka_zica?_r=1&_t=ZS-9C7hMMSDo2b"
+        },
+        {
+          "tipo": "Spotify",
+          "url": "https://open.spotify.com/user/31hpxjd2xknm5j7qtaeb3blplo6e?si=TgmXMnJ0Q7arkeKRvkSyTw&utm_source=copy-link&sci=spotify%3Acard-config%3A2sOMCGsCyyIwCdlBtVBx0h"
+        }
+      ],
       "campos": [
         {
           "chave": "Signo",
@@ -281,19 +294,6 @@
       "exemplo": false
     },
     {
-      "id": "mytae",
-      "nome": "Mytae",
-      "cargo": "Membro",
-      "bio": "",
-      "cor": "#ff2a2a",
-      "tags": [],
-      "links": [],
-      "campos": [],
-      "secoes": [],
-      "foto": "fotos/4b651b61d7644e90.jpg",
-      "exemplo": false
-    },
-    {
       "id": "anderson",
       "nome": "Anderson",
       "cargo": "Membro",
@@ -308,7 +308,7 @@
         }
       ],
       "secoes": [],
-      "foto": "fotos/49222ba5705f2628.jpg",
+      "foto": "fotos/4fb5e3153486c1fb.jpg",
       "exemplo": false
     }
   ]
