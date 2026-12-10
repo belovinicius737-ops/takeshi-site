@@ -1,5 +1,5 @@
 {
-  "versao": 27,
+  "versao": 30,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -34,7 +34,10 @@
     "10/12/2026, 20:03:58 · Nogueira🥋: /portfolio",
     "10/12/2026, 20:05:43 · jota: /portfolio",
     "10/12/2026, 20:11:22 · Alewton: /portfolio",
-    "10/12/2026, 20:15:18 · Mytae: /bio"
+    "10/12/2026, 20:15:18 · Mytae: /bio",
+    "10/12/2026, 20:19:26 · Portfólio removido: Mytae",
+    "10/12/2026, 20:20:10 · yas: /portfolio",
+    "10/12/2026, 20:21:58 · Jyz: /fundo"
   ],
   "members": [
     {
@@ -73,7 +76,7 @@
       "links": [],
       "campos": [],
       "secoes": [],
-      "foto": "fotos/32d041901bf4aeb9.jpg",
+      "foto": "fotos/7472756b778f9643.jpg",
       "exemplo": false
     },
     {
@@ -116,19 +119,6 @@
       "exemplo": false
     },
     {
-      "id": "mytae",
-      "nome": "Mytae",
-      "cargo": "Membro",
-      "bio": "amo o meu malandro, só nele encontro a paz, malandro não e solto e preso, e ele é meu.",
-      "cor": "#ff2a2a",
-      "tags": [],
-      "links": [],
-      "campos": [],
-      "secoes": [],
-      "foto": "fotos/0892262495f52c2f.jpg",
-      "exemplo": false
-    },
-    {
       "id": "jyz",
       "nome": "Jyz",
       "cargo": "Membro",
@@ -139,7 +129,8 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/2ec8141397aa6c54.jpg",
-      "exemplo": false
+      "exemplo": false,
+      "fundo": "mar"
     },
     {
       "id": "nogueira",
