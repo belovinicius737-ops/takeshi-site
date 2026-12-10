@@ -1,5 +1,5 @@
 {
-  "versao": 35,
+  "versao": 38,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,9 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 18:46:02 · Zica: /portfolio",
-    "10/12/2026, 18:46:03 · Zica: /portfolio",
-    "10/12/2026, 18:50:10 · yas: /portfolio",
     "10/12/2026, 18:54:32 · Mikaely: /portfolio",
     "10/12/2026, 18:57:05 · Hanna: /portfolio",
     "10/12/2026, 18:58:30 · Zica: /bio",
@@ -38,7 +35,10 @@
     "10/12/2026, 20:24:19 · Jyz: /cargo",
     "10/12/2026, 20:24:33 · Hanna: /cargo",
     "10/12/2026, 20:24:49 · alien: /tag",
-    "10/12/2026, 20:25:31 · alien: /campo"
+    "10/12/2026, 20:25:31 · alien: /campo",
+    "10/12/2026, 20:27:07 · alien: /fotoextra",
+    "10/12/2026, 20:28:26 · enzo: /portfolio",
+    "10/12/2026, 20:28:58 · alien: /rede"
   ],
   "members": [
     {
@@ -168,14 +168,27 @@
       "tags": [
         "Alienzuda zip zio"
       ],
-      "links": [],
+      "links": [
+        {
+          "tipo": "Instagram",
+          "url": "https://www.instagram.com/aligenigena_.100?avpt=MWV0ejFodXoweDB4Yw=="
+        }
+      ],
       "campos": [
         {
           "chave": "Signo",
           "valor": "Leão"
         }
       ],
-      "secoes": [],
+      "secoes": [
+        {
+          "titulo": "Galeria",
+          "tipo": "galeria",
+          "itens": [
+            "fotos/16a123862600db6b.jpg"
+          ]
+        }
+      ],
       "foto": "fotos/70d6cc3116cdc5aa.jpg",
       "exemplo": false
     },
@@ -216,6 +229,19 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/6d3e807237d89d40.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "enzo",
+      "nome": "enzo",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/b346c1061c2ca4e5.jpg",
       "exemplo": false
     }
   ]
