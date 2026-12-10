@@ -1,5 +1,5 @@
 {
-  "versao": 42,
+  "versao": 44,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,8 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 19:03:14 · bOT hades: /bio",
-    "10/12/2026, 19:06:52 · bOT hades: /bio",
     "10/12/2026, 19:11:07 · angel: /portfolio",
     "10/12/2026, 19:41:03 · Mytae: /portfolio",
     "10/12/2026, 19:46:36 · Jyz: /portfolio",
@@ -38,7 +36,9 @@
     "10/12/2026, 20:32:40 · Raffa: /portfolio",
     "10/12/2026, 20:34:35 · Mytae: /portfolio",
     "10/12/2026, 20:35:41 · Hanna: /bio",
-    "10/12/2026, 20:36:23 · Hanna: /campo"
+    "10/12/2026, 20:36:23 · Hanna: /campo",
+    "10/12/2026, 20:37:32 · Hanna: /fotoextra",
+    "10/12/2026, 20:38:25 · enzo: /bio"
   ],
   "members": [
     {
@@ -107,7 +107,15 @@
           "valor": "Capricórnio"
         }
       ],
-      "secoes": [],
+      "secoes": [
+        {
+          "titulo": "Galeria",
+          "tipo": "galeria",
+          "itens": [
+            "fotos/294a14857a340a0a.jpg"
+          ]
+        }
+      ],
       "foto": "fotos/07e9e20df6f17928.jpg",
       "exemplo": false
     },
@@ -240,7 +248,7 @@
       "id": "enzo",
       "nome": "enzo",
       "cargo": "Membro",
-      "bio": "",
+      "bio": "\"morra como herói ou viva até virar o vilão\"",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
