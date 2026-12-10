@@ -1,5 +1,5 @@
 {
-  "versao": 15,
+  "versao": 16,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -22,7 +22,8 @@
     "10/12/2026, 18:58:54 · Mikaely: /portfolio",
     "10/12/2026, 19:03:14 · bOT hades: /bio",
     "10/12/2026, 19:06:52 · bOT hades: /bio",
-    "10/12/2026, 19:11:07 · angel: /portfolio"
+    "10/12/2026, 19:11:07 · angel: /portfolio",
+    "10/12/2026, 19:41:03 · Mytae: /portfolio"
   ],
   "members": [
     {
@@ -101,6 +102,19 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/18372e57d92608ed.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "mytae",
+      "nome": "Mytae",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/0892262495f52c2f.jpg",
       "exemplo": false
     }
   ]
