@@ -1,5 +1,5 @@
 {
-  "versao": 26,
+  "versao": 27,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -33,7 +33,8 @@
     "10/12/2026, 20:03:31 · Mayara: /portfolio",
     "10/12/2026, 20:03:58 · Nogueira🥋: /portfolio",
     "10/12/2026, 20:05:43 · jota: /portfolio",
-    "10/12/2026, 20:11:22 · Alewton: /portfolio"
+    "10/12/2026, 20:11:22 · Alewton: /portfolio",
+    "10/12/2026, 20:15:18 · Mytae: /bio"
   ],
   "members": [
     {
@@ -118,7 +119,7 @@
       "id": "mytae",
       "nome": "Mytae",
       "cargo": "Membro",
-      "bio": "",
+      "bio": "amo o meu malandro, só nele encontro a paz, malandro não e solto e preso, e ele é meu.",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
