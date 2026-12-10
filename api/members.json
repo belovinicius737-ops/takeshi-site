@@ -1,5 +1,5 @@
 {
-  "versao": 16,
+  "versao": 17,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -23,7 +23,8 @@
     "10/12/2026, 19:03:14 · bOT hades: /bio",
     "10/12/2026, 19:06:52 · bOT hades: /bio",
     "10/12/2026, 19:11:07 · angel: /portfolio",
-    "10/12/2026, 19:41:03 · Mytae: /portfolio"
+    "10/12/2026, 19:41:03 · Mytae: /portfolio",
+    "10/12/2026, 19:46:36 · Jyz: /portfolio"
   ],
   "members": [
     {
@@ -115,6 +116,19 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/0892262495f52c2f.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "jyz",
+      "nome": "Jyz",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/2ec8141397aa6c54.jpg",
       "exemplo": false
     }
   ]
