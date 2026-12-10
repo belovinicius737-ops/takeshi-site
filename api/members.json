@@ -1,5 +1,5 @@
 {
-  "versao": 44,
+  "versao": 47,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,9 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 19:11:07 · angel: /portfolio",
-    "10/12/2026, 19:41:03 · Mytae: /portfolio",
-    "10/12/2026, 19:46:36 · Jyz: /portfolio",
     "10/12/2026, 19:48:32 · Nogueira🥋: /portfolio",
     "10/12/2026, 19:54:13 · yas: /portfolio",
     "10/12/2026, 19:54:39 · yas: /portfolio",
@@ -38,7 +35,10 @@
     "10/12/2026, 20:35:41 · Hanna: /bio",
     "10/12/2026, 20:36:23 · Hanna: /campo",
     "10/12/2026, 20:37:32 · Hanna: /fotoextra",
-    "10/12/2026, 20:38:25 · enzo: /bio"
+    "10/12/2026, 20:38:25 · enzo: /bio",
+    "10/12/2026, 20:40:53 · enzo: /campo",
+    "10/12/2026, 20:41:01 · Anderson: /portfolio",
+    "10/12/2026, 20:41:30 · Zica: /campo"
   ],
   "members": [
     {
@@ -62,7 +62,12 @@
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
-      "campos": [],
+      "campos": [
+        {
+          "chave": "Signo",
+          "valor": "Peixes"
+        }
+      ],
       "secoes": [],
       "foto": "fotos/bf3e957fb93914e4.jpg",
       "exemplo": false
@@ -252,7 +257,12 @@
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
-      "campos": [],
+      "campos": [
+        {
+          "chave": "Signo",
+          "valor": "Libra"
+        }
+      ],
       "secoes": [],
       "foto": "fotos/b346c1061c2ca4e5.jpg",
       "exemplo": false
@@ -281,6 +291,19 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/4b651b61d7644e90.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "anderson",
+      "nome": "Anderson",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/49222ba5705f2628.jpg",
       "exemplo": false
     }
   ]
