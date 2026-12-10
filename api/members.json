@@ -1,5 +1,5 @@
 {
-  "versao": 21,
+  "versao": 22,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -28,7 +28,8 @@
     "10/12/2026, 19:48:32 · Nogueira🥋: /portfolio",
     "10/12/2026, 19:54:13 · yas: /portfolio",
     "10/12/2026, 19:54:39 · yas: /portfolio",
-    "10/12/2026, 19:55:02 · Diego: /portfolio"
+    "10/12/2026, 19:55:02 · Diego: /portfolio",
+    "10/12/2026, 19:59:23 · alien: /portfolio"
   ],
   "members": [
     {
@@ -159,6 +160,19 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/9cf09ff6f878a8f5.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "alien",
+      "nome": "alien",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/70d6cc3116cdc5aa.jpg",
       "exemplo": false
     }
   ]
