@@ -1,5 +1,5 @@
 {
-  "versao": 54,
+  "versao": 57,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,9 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:05:43 · jota: /portfolio",
-    "10/12/2026, 20:11:22 · Alewton: /portfolio",
-    "10/12/2026, 20:15:18 · Mytae: /bio",
     "10/12/2026, 20:19:26 · Portfólio removido: Mytae",
     "10/12/2026, 20:20:10 · yas: /portfolio",
     "10/12/2026, 20:21:58 · Jyz: /fundo",
@@ -38,7 +35,10 @@
     "10/12/2026, 20:51:36 · Portfólio removido: Mytae",
     "10/12/2026, 20:51:58 · Zica: /rede",
     "10/12/2026, 20:51:59 · Zica: /rede",
-    "10/12/2026, 20:51:59 · Zica: /rede"
+    "10/12/2026, 20:51:59 · Zica: /rede",
+    "10/12/2026, 20:52:21 · alien: /fotoextra",
+    "10/12/2026, 20:55:07 · Azriel: /portfolio",
+    "10/12/2026, 20:56:58 · Mytae: /portfolio"
   ],
   "members": [
     {
@@ -216,7 +216,8 @@
           "titulo": "Galeria",
           "tipo": "galeria",
           "itens": [
-            "fotos/16a123862600db6b.jpg"
+            "fotos/16a123862600db6b.jpg",
+            "fotos/057be305d679bdb5.jpg"
           ]
         }
       ],
@@ -309,6 +310,32 @@
       ],
       "secoes": [],
       "foto": "fotos/4fb5e3153486c1fb.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "azriel",
+      "nome": "Azriel",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/f67be68d873ac1ea.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "mytae",
+      "nome": "Mytae",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/737d307771602968.jpg",
       "exemplo": false
     }
   ]
