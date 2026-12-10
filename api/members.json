@@ -1,5 +1,5 @@
 {
-  "versao": 30,
+  "versao": 35,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,10 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 04:23:17 · Configuração atualizada pelo bot",
-    "10/12/2026, 18:24:55 · Configuração atualizada pelo bot",
-    "10/12/2026, 18:25:37 · Configuração atualizada pelo bot",
-    "10/12/2026, 18:43:04 · bOT hades: /portfolio",
     "10/12/2026, 18:46:02 · Zica: /portfolio",
     "10/12/2026, 18:46:03 · Zica: /portfolio",
     "10/12/2026, 18:50:10 · yas: /portfolio",
@@ -37,7 +33,12 @@
     "10/12/2026, 20:15:18 · Mytae: /bio",
     "10/12/2026, 20:19:26 · Portfólio removido: Mytae",
     "10/12/2026, 20:20:10 · yas: /portfolio",
-    "10/12/2026, 20:21:58 · Jyz: /fundo"
+    "10/12/2026, 20:21:58 · Jyz: /fundo",
+    "10/12/2026, 20:23:02 · alien: /bio",
+    "10/12/2026, 20:24:19 · Jyz: /cargo",
+    "10/12/2026, 20:24:33 · Hanna: /cargo",
+    "10/12/2026, 20:24:49 · alien: /tag",
+    "10/12/2026, 20:25:31 · alien: /campo"
   ],
   "members": [
     {
@@ -95,7 +96,7 @@
     {
       "id": "hanna",
       "nome": "Hanna",
-      "cargo": "Membro",
+      "cargo": "admin",
       "bio": "",
       "cor": "#ff2a2a",
       "tags": [],
@@ -121,7 +122,7 @@
     {
       "id": "jyz",
       "nome": "Jyz",
-      "cargo": "Membro",
+      "cargo": "admin",
       "bio": "",
       "cor": "#ff2a2a",
       "tags": [],
@@ -162,11 +163,18 @@
       "id": "alien",
       "nome": "alien",
       "cargo": "Membro",
-      "bio": "",
+      "bio": "Pobre sombra envolta em escuridão, tuas ações trazem dor e sofrimento à humanidade, tua alma vazia afoga-se nos teus pecados. Como desejas ver a morte?",
       "cor": "#ff2a2a",
-      "tags": [],
+      "tags": [
+        "Alienzuda zip zio"
+      ],
       "links": [],
-      "campos": [],
+      "campos": [
+        {
+          "chave": "Signo",
+          "valor": "Leão"
+        }
+      ],
       "secoes": [],
       "foto": "fotos/70d6cc3116cdc5aa.jpg",
       "exemplo": false
