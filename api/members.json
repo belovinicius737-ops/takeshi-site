@@ -1,5 +1,5 @@
 {
-  "versao": 38,
+  "versao": 42,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,10 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 18:54:32 · Mikaely: /portfolio",
-    "10/12/2026, 18:57:05 · Hanna: /portfolio",
-    "10/12/2026, 18:58:30 · Zica: /bio",
-    "10/12/2026, 18:58:54 · Mikaely: /portfolio",
     "10/12/2026, 19:03:14 · bOT hades: /bio",
     "10/12/2026, 19:06:52 · bOT hades: /bio",
     "10/12/2026, 19:11:07 · angel: /portfolio",
@@ -38,7 +34,11 @@
     "10/12/2026, 20:25:31 · alien: /campo",
     "10/12/2026, 20:27:07 · alien: /fotoextra",
     "10/12/2026, 20:28:26 · enzo: /portfolio",
-    "10/12/2026, 20:28:58 · alien: /rede"
+    "10/12/2026, 20:28:58 · alien: /rede",
+    "10/12/2026, 20:32:40 · Raffa: /portfolio",
+    "10/12/2026, 20:34:35 · Mytae: /portfolio",
+    "10/12/2026, 20:35:41 · Hanna: /bio",
+    "10/12/2026, 20:36:23 · Hanna: /campo"
   ],
   "members": [
     {
@@ -97,11 +97,16 @@
       "id": "hanna",
       "nome": "Hanna",
       "cargo": "admin",
-      "bio": "",
+      "bio": "O impossível é só questão de opinião",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
-      "campos": [],
+      "campos": [
+        {
+          "chave": "Signo",
+          "valor": "Capricórnio"
+        }
+      ],
       "secoes": [],
       "foto": "fotos/07e9e20df6f17928.jpg",
       "exemplo": false
@@ -242,6 +247,32 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/b346c1061c2ca4e5.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "raffa",
+      "nome": "Raffa",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/0ecc556beead7191.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "mytae",
+      "nome": "Mytae",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/4b651b61d7644e90.jpg",
       "exemplo": false
     }
   ]
