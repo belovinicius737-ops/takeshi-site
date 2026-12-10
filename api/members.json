@@ -1,5 +1,5 @@
 {
-  "versao": 7,
+  "versao": 9,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -14,7 +14,9 @@
     "10/12/2026, 18:25:37 · Configuração atualizada pelo bot",
     "10/12/2026, 18:43:04 · bOT hades: /portfolio",
     "10/12/2026, 18:46:02 · Zica: /portfolio",
-    "10/12/2026, 18:46:03 · Zica: /portfolio"
+    "10/12/2026, 18:46:03 · Zica: /portfolio",
+    "10/12/2026, 18:50:10 · yas: /portfolio",
+    "10/12/2026, 18:54:32 · Mikaely: /portfolio"
   ],
   "members": [
     {
@@ -41,6 +43,32 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/bf3e957fb93914e4.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "yas",
+      "nome": "yas",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/ee78c45f42a36e42.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "mikaely",
+      "nome": "Mikaely",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/d45d903c2e0d1ba3.jpg",
       "exemplo": false
     }
   ]
