@@ -1,5 +1,5 @@
 {
-  "versao": 12,
+  "versao": 14,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -19,14 +19,16 @@
     "10/12/2026, 18:54:32 · Mikaely: /portfolio",
     "10/12/2026, 18:57:05 · Hanna: /portfolio",
     "10/12/2026, 18:58:30 · Zica: /bio",
-    "10/12/2026, 18:58:54 · Mikaely: /portfolio"
+    "10/12/2026, 18:58:54 · Mikaely: /portfolio",
+    "10/12/2026, 19:03:14 · bOT hades: /bio",
+    "10/12/2026, 19:06:52 · bOT hades: /bio"
   ],
   "members": [
     {
       "id": "bot-hades",
       "nome": "bOT hades",
       "cargo": "Membro",
-      "bio": "",
+      "bio": "O robô que não dorme. Faz figurinha, anima o grupo e cuida do nosso site. 🤖",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
