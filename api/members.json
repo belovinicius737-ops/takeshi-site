@@ -1,5 +1,5 @@
 {
-  "versao": 97,
+  "versao": 100,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,9 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 21:10:26 · Mytae: /campo",
-    "10/12/2026, 21:10:40 · Mytae: /campo",
-    "10/12/2026, 21:11:12 · Raffa: /campo",
     "10/12/2026, 21:11:50 · Mytae: /cargo",
     "10/12/2026, 21:14:23 · Mytae: /campo",
     "10/12/2026, 21:15:49 · Jyz: /campo",
@@ -38,7 +35,10 @@
     "11/12/2026, 03:01:43 · Hanna: /rede",
     "11/12/2026, 18:13:05 · bOT hades: /portfolio",
     "11/12/2026, 18:50:10 · Anderson: /cargo",
-    "11/12/2026, 18:54:50 · Anderson: /rede"
+    "11/12/2026, 18:54:50 · Anderson: /rede",
+    "11/12/2026, 20:07:42 · Jyz: /fotoextra",
+    "11/12/2026, 20:08:14 · Jyz: /fotoextra",
+    "11/12/2026, 20:08:53 · Jyz: /fotoextra"
   ],
   "members": [
     {
@@ -225,7 +225,10 @@
           "titulo": "Galeria",
           "tipo": "galeria",
           "itens": [
-            "fotos/04afe7e9a84f14e0.jpg"
+            "fotos/04afe7e9a84f14e0.jpg",
+            "fotos/d57998982a1873a5.jpg",
+            "fotos/a846bedafd2ae632.jpg",
+            "fotos/2ffcb4de6000e8b9.jpg"
           ]
         }
       ],
