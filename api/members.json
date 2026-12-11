@@ -1,5 +1,5 @@
 {
-  "versao": 82,
+  "versao": 84,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,8 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:51:59 · Zica: /rede",
-    "10/12/2026, 20:51:59 · Zica: /rede",
     "10/12/2026, 20:52:21 · alien: /fotoextra",
     "10/12/2026, 20:55:07 · Azriel: /portfolio",
     "10/12/2026, 20:56:58 · Mytae: /portfolio",
@@ -38,7 +36,9 @@
     "11/12/2026, 02:08:38 · Ru4n: /bio",
     "11/12/2026, 02:11:15 · alien: /rede",
     "11/12/2026, 02:12:03 · Luan: /bio",
-    "11/12/2026, 02:13:11 · Hanna: /cargo"
+    "11/12/2026, 02:13:11 · Hanna: /cargo",
+    "11/12/2026, 02:16:22 · Hanna: /tag",
+    "11/12/2026, 02:18:02 · Hanna: /rede"
   ],
   "members": [
     {
@@ -122,8 +122,15 @@
       "cargo": "Admin",
       "bio": "O impossível é só questão de opinião",
       "cor": "#ff2a2a",
-      "tags": [],
-      "links": [],
+      "tags": [
+        "Sanity's Fall"
+      ],
+      "links": [
+        {
+          "tipo": "Instagram",
+          "url": "https://www.instagram.com/pvdnanaazyy?avpt=YTkzY2R6czl5ZTl4"
+        }
+      ],
       "campos": [
         {
           "chave": "Signo",
