@@ -1,5 +1,5 @@
 {
-  "versao": 57,
+  "versao": 61,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,10 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:19:26 · Portfólio removido: Mytae",
-    "10/12/2026, 20:20:10 · yas: /portfolio",
-    "10/12/2026, 20:21:58 · Jyz: /fundo",
-    "10/12/2026, 20:23:02 · alien: /bio",
     "10/12/2026, 20:24:19 · Jyz: /cargo",
     "10/12/2026, 20:24:33 · Hanna: /cargo",
     "10/12/2026, 20:24:49 · alien: /tag",
@@ -38,7 +34,11 @@
     "10/12/2026, 20:51:59 · Zica: /rede",
     "10/12/2026, 20:52:21 · alien: /fotoextra",
     "10/12/2026, 20:55:07 · Azriel: /portfolio",
-    "10/12/2026, 20:56:58 · Mytae: /portfolio"
+    "10/12/2026, 20:56:58 · Mytae: /portfolio",
+    "10/12/2026, 20:57:59 · Mytae: /bio",
+    "10/12/2026, 20:58:14 · alien: /fotoextra",
+    "10/12/2026, 20:58:49 · osurfistazx: /portfolio",
+    "10/12/2026, 21:01:51 · Jyz: /fotoextra"
   ],
   "members": [
     {
@@ -159,7 +159,15 @@
       "tags": [],
       "links": [],
       "campos": [],
-      "secoes": [],
+      "secoes": [
+        {
+          "titulo": "Galeria",
+          "tipo": "galeria",
+          "itens": [
+            "fotos/04afe7e9a84f14e0.jpg"
+          ]
+        }
+      ],
       "foto": "fotos/2ec8141397aa6c54.jpg",
       "exemplo": false,
       "fundo": "mar"
@@ -217,7 +225,8 @@
           "tipo": "galeria",
           "itens": [
             "fotos/16a123862600db6b.jpg",
-            "fotos/057be305d679bdb5.jpg"
+            "fotos/057be305d679bdb5.jpg",
+            "fotos/3a589b4ea7fdbbe6.jpg"
           ]
         }
       ],
@@ -329,13 +338,26 @@
       "id": "mytae",
       "nome": "Mytae",
       "cargo": "Membro",
-      "bio": "",
+      "bio": "amo o meu malandro, só nele encontro a paz, malandro não e solto e preso, e ele é meu.",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
       "campos": [],
       "secoes": [],
       "foto": "fotos/737d307771602968.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "osurfistazx",
+      "nome": "osurfistazx",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/49043aa385c8f1a3.jpg",
       "exemplo": false
     }
   ]
