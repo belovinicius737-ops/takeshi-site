@@ -1,5 +1,5 @@
 {
-  "versao": 61,
+  "versao": 66,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,11 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:24:19 · Jyz: /cargo",
-    "10/12/2026, 20:24:33 · Hanna: /cargo",
-    "10/12/2026, 20:24:49 · alien: /tag",
-    "10/12/2026, 20:25:31 · alien: /campo",
-    "10/12/2026, 20:27:07 · alien: /fotoextra",
     "10/12/2026, 20:28:26 · enzo: /portfolio",
     "10/12/2026, 20:28:58 · alien: /rede",
     "10/12/2026, 20:32:40 · Raffa: /portfolio",
@@ -38,7 +33,12 @@
     "10/12/2026, 20:57:59 · Mytae: /bio",
     "10/12/2026, 20:58:14 · alien: /fotoextra",
     "10/12/2026, 20:58:49 · osurfistazx: /portfolio",
-    "10/12/2026, 21:01:51 · Jyz: /fotoextra"
+    "10/12/2026, 21:01:51 · Jyz: /fotoextra",
+    "10/12/2026, 21:03:22 · Raffa: /fotoextra",
+    "10/12/2026, 21:03:24 · Diego: /portfolio",
+    "10/12/2026, 21:04:05 · Mytae: /bio",
+    "10/12/2026, 21:05:28 · Raffa: /bio",
+    "10/12/2026, 21:06:15 · Mytae: /fotoextra"
   ],
   "members": [
     {
@@ -195,7 +195,7 @@
       "links": [],
       "campos": [],
       "secoes": [],
-      "foto": "fotos/9cf09ff6f878a8f5.jpg",
+      "foto": "fotos/d82f0b82d0fb5957.jpg",
       "exemplo": false
     },
     {
@@ -294,12 +294,20 @@
       "id": "raffa",
       "nome": "Raffa",
       "cargo": "Membro",
-      "bio": "",
+      "bio": "A própria luta para chegar ao topo basta para encher o coração de um homem, é preciso imaginar Sísifo feliz.",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
       "campos": [],
-      "secoes": [],
+      "secoes": [
+        {
+          "titulo": "Galeria",
+          "tipo": "galeria",
+          "itens": [
+            "fotos/89fb704dfa1cf7a0.jpg"
+          ]
+        }
+      ],
       "foto": "fotos/0ecc556beead7191.jpg",
       "exemplo": false
     },
@@ -338,12 +346,20 @@
       "id": "mytae",
       "nome": "Mytae",
       "cargo": "Membro",
-      "bio": "amo o meu malandro, só nele encontro a paz, malandro não e solto e preso, e ele é meu.",
+      "bio": "Filha da insubmissão, símbolo da autonomia e da recusa em ajoelhar-se diante de uma autoridade imposta. Nem toda criação nasceu para obedecer.",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
       "campos": [],
-      "secoes": [],
+      "secoes": [
+        {
+          "titulo": "Galeria",
+          "tipo": "galeria",
+          "itens": [
+            "fotos/6711fc0dfb9c7405.jpg"
+          ]
+        }
+      ],
       "foto": "fotos/737d307771602968.jpg",
       "exemplo": false
     },
