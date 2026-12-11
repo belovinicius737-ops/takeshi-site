@@ -1,5 +1,5 @@
 {
-  "versao": 66,
+  "versao": 67,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,7 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:28:26 · enzo: /portfolio",
     "10/12/2026, 20:28:58 · alien: /rede",
     "10/12/2026, 20:32:40 · Raffa: /portfolio",
     "10/12/2026, 20:34:35 · Mytae: /portfolio",
@@ -38,7 +37,8 @@
     "10/12/2026, 21:03:24 · Diego: /portfolio",
     "10/12/2026, 21:04:05 · Mytae: /bio",
     "10/12/2026, 21:05:28 · Raffa: /bio",
-    "10/12/2026, 21:06:15 · Mytae: /fotoextra"
+    "10/12/2026, 21:06:15 · Mytae: /fotoextra",
+    "10/12/2026, 21:07:46 · Jyz: /bio"
   ],
   "members": [
     {
@@ -154,7 +154,7 @@
       "id": "jyz",
       "nome": "Jyz",
       "cargo": "admin",
-      "bio": "",
+      "bio": "Enquanto os anjos puderem voar, os demônios serão livres para andar sobre a terra. E os humanos os culparão pelos pecados que eles mesmos cometem. O céu observa, o inferno ri, e o homem finge ser inocente.",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
