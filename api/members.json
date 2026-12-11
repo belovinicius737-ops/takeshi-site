@@ -1,5 +1,5 @@
 {
-  "versao": 75,
+  "versao": 76,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,7 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:41:01 · Anderson: /portfolio",
     "10/12/2026, 20:41:30 · Zica: /campo",
     "10/12/2026, 20:42:26 · Anderson: /bio",
     "10/12/2026, 20:43:13 · Anderson: /campo",
@@ -38,7 +37,8 @@
     "10/12/2026, 21:14:23 · Mytae: /campo",
     "10/12/2026, 21:15:49 · Jyz: /campo",
     "10/12/2026, 21:16:13 · Mikaely: /campo",
-    "10/12/2026, 21:18:34 · Jyz: /rede"
+    "10/12/2026, 21:18:34 · Jyz: /rede",
+    "10/12/2026, 21:25:55 · tsunami: /portfolio"
   ],
   "members": [
     {
@@ -399,6 +399,19 @@
       "campos": [],
       "secoes": [],
       "foto": "fotos/49043aa385c8f1a3.jpg",
+      "exemplo": false
+    },
+    {
+      "id": "tsunami",
+      "nome": "tsunami",
+      "cargo": "Membro",
+      "bio": "",
+      "cor": "#ff2a2a",
+      "tags": [],
+      "links": [],
+      "campos": [],
+      "secoes": [],
+      "foto": "fotos/7c18cf649f73f93c.jpg",
       "exemplo": false
     }
   ]
