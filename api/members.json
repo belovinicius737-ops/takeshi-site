@@ -1,5 +1,5 @@
 {
-  "versao": 90,
+  "versao": 92,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,8 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 21:01:51 · Jyz: /fotoextra",
-    "10/12/2026, 21:03:22 · Raffa: /fotoextra",
     "10/12/2026, 21:03:24 · Diego: /portfolio",
     "10/12/2026, 21:04:05 · Mytae: /bio",
     "10/12/2026, 21:05:28 · Raffa: /bio",
@@ -38,7 +36,9 @@
     "11/12/2026, 02:24:10 · Hanna: /historia",
     "11/12/2026, 02:27:27 · Hanna: /amigos",
     "11/12/2026, 02:28:12 · Mikaely: /rede",
-    "11/12/2026, 02:30:13 · Hanna: /musica"
+    "11/12/2026, 02:30:13 · Hanna: /musica",
+    "11/12/2026, 02:31:38 · Hanna: /gosta",
+    "11/12/2026, 02:32:13 · Hanna: /conquista"
   ],
   "members": [
     {
@@ -172,6 +172,12 @@
           "artista": "Charlie Brown Jr",
           "url": "https://youtu.be/DRhEueqE7Uw?is=1JsuYOK3BSZX5mzv"
         }
+      ],
+      "gosta": [
+        "Chorão e Skate"
+      ],
+      "conquistas": [
+        "Paz"
       ]
     },
     {
