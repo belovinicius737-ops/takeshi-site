@@ -1,5 +1,5 @@
 {
-  "versao": 79,
+  "versao": 82,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,9 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:49:53 · Anderson: /portfolio",
-    "10/12/2026, 20:51:36 · Portfólio removido: Mytae",
-    "10/12/2026, 20:51:58 · Zica: /rede",
     "10/12/2026, 20:51:59 · Zica: /rede",
     "10/12/2026, 20:51:59 · Zica: /rede",
     "10/12/2026, 20:52:21 · alien: /fotoextra",
@@ -38,7 +35,10 @@
     "10/12/2026, 21:25:55 · tsunami: /portfolio",
     "11/12/2026, 02:04:35 · Luan: /portfolio",
     "11/12/2026, 02:06:51 · Ru4n: /portfolio",
-    "11/12/2026, 02:08:38 · Ru4n: /bio"
+    "11/12/2026, 02:08:38 · Ru4n: /bio",
+    "11/12/2026, 02:11:15 · alien: /rede",
+    "11/12/2026, 02:12:03 · Luan: /bio",
+    "11/12/2026, 02:13:11 · Hanna: /cargo"
   ],
   "members": [
     {
@@ -119,7 +119,7 @@
     {
       "id": "hanna",
       "nome": "Hanna",
-      "cargo": "admin",
+      "cargo": "Admin",
       "bio": "O impossível é só questão de opinião",
       "cor": "#ff2a2a",
       "tags": [],
@@ -226,6 +226,10 @@
         {
           "tipo": "Instagram",
           "url": "https://www.instagram.com/aligenigena_.100?avpt=MWV0ejFodXoweDB4Yw=="
+        },
+        {
+          "tipo": "Spotify",
+          "url": "https://open.spotify.com/user/31b2gs7ksdhodqxkc33kqsabpbhe?si=dacGrIT1SUiQJbBTyl-ofg&utm_source=copy-link&sci=spotify%3Acard-config%3A3J6mP0OfPea3xDTFvx6iOO"
         }
       ],
       "campos": [
@@ -418,7 +422,7 @@
       "id": "luan",
       "nome": "Luan",
       "cargo": "Membro",
-      "bio": "",
+      "bio": "Odeio casais.",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
