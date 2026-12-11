@@ -1,5 +1,5 @@
 {
-  "versao": 84,
+  "versao": 86,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,8 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:52:21 · alien: /fotoextra",
-    "10/12/2026, 20:55:07 · Azriel: /portfolio",
     "10/12/2026, 20:56:58 · Mytae: /portfolio",
     "10/12/2026, 20:57:59 · Mytae: /bio",
     "10/12/2026, 20:58:14 · alien: /fotoextra",
@@ -38,7 +36,9 @@
     "11/12/2026, 02:12:03 · Luan: /bio",
     "11/12/2026, 02:13:11 · Hanna: /cargo",
     "11/12/2026, 02:16:22 · Hanna: /tag",
-    "11/12/2026, 02:18:02 · Hanna: /rede"
+    "11/12/2026, 02:18:02 · Hanna: /rede",
+    "11/12/2026, 02:20:25 · Hanna: /fotoextra",
+    "11/12/2026, 02:21:38 · Mikaely: /fotoextra"
   ],
   "members": [
     {
@@ -112,7 +112,15 @@
           "valor": "Capricórnio"
         }
       ],
-      "secoes": [],
+      "secoes": [
+        {
+          "titulo": "Galeria",
+          "tipo": "galeria",
+          "itens": [
+            "fotos/5abfcf5af716116c.jpg"
+          ]
+        }
+      ],
       "foto": "fotos/55263d22e53817c4.jpg",
       "exemplo": false
     },
@@ -142,7 +150,8 @@
           "titulo": "Galeria",
           "tipo": "galeria",
           "itens": [
-            "fotos/294a14857a340a0a.jpg"
+            "fotos/294a14857a340a0a.jpg",
+            "fotos/ea323e8730f7ccf4.jpg"
           ]
         }
       ],
