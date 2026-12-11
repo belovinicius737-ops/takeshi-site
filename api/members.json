@@ -1,5 +1,5 @@
 {
-  "versao": 94,
+  "versao": 95,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,7 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 21:05:28 · Raffa: /bio",
     "10/12/2026, 21:06:15 · Mytae: /fotoextra",
     "10/12/2026, 21:07:46 · Jyz: /bio",
     "10/12/2026, 21:10:26 · Mytae: /campo",
@@ -38,7 +37,8 @@
     "11/12/2026, 02:31:38 · Hanna: /gosta",
     "11/12/2026, 02:32:13 · Hanna: /conquista",
     "11/12/2026, 02:54:46 · Mikaely: /rede",
-    "11/12/2026, 03:01:43 · Hanna: /rede"
+    "11/12/2026, 03:01:43 · Hanna: /rede",
+    "11/12/2026, 18:13:05 · bOT hades: /portfolio"
   ],
   "members": [
     {
@@ -51,7 +51,7 @@
       "links": [],
       "campos": [],
       "secoes": [],
-      "foto": "fotos/ada97b2a8911b54b.jpg",
+      "foto": "fotos/04d84b9f9a5a7b3b.jpg",
       "exemplo": false
     },
     {
