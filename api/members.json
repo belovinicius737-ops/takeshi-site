@@ -1,5 +1,5 @@
 {
-  "versao": 96,
+  "versao": 97,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,7 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 21:07:46 · Jyz: /bio",
     "10/12/2026, 21:10:26 · Mytae: /campo",
     "10/12/2026, 21:10:40 · Mytae: /campo",
     "10/12/2026, 21:11:12 · Raffa: /campo",
@@ -38,7 +37,8 @@
     "11/12/2026, 02:54:46 · Mikaely: /rede",
     "11/12/2026, 03:01:43 · Hanna: /rede",
     "11/12/2026, 18:13:05 · bOT hades: /portfolio",
-    "11/12/2026, 18:50:10 · Anderson: /cargo"
+    "11/12/2026, 18:50:10 · Anderson: /cargo",
+    "11/12/2026, 18:54:50 · Anderson: /rede"
   ],
   "members": [
     {
@@ -388,7 +388,12 @@
       "bio": "\"penso, e logo desisto.\"",
       "cor": "#ff2a2a",
       "tags": [],
-      "links": [],
+      "links": [
+        {
+          "tipo": "Whatsapp",
+          "url": "https://wa.me/558387137018?text=oii,%20tudo%20bem?%20"
+        }
+      ],
       "campos": [
         {
           "chave": "Signo",
