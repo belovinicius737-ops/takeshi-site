@@ -1,5 +1,5 @@
 {
-  "versao": 89,
+  "versao": 90,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,7 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:58:49 · osurfistazx: /portfolio",
     "10/12/2026, 21:01:51 · Jyz: /fotoextra",
     "10/12/2026, 21:03:22 · Raffa: /fotoextra",
     "10/12/2026, 21:03:24 · Diego: /portfolio",
@@ -38,7 +37,8 @@
     "11/12/2026, 02:21:38 · Mikaely: /fotoextra",
     "11/12/2026, 02:24:10 · Hanna: /historia",
     "11/12/2026, 02:27:27 · Hanna: /amigos",
-    "11/12/2026, 02:28:12 · Mikaely: /rede"
+    "11/12/2026, 02:28:12 · Mikaely: /rede",
+    "11/12/2026, 02:30:13 · Hanna: /musica"
   ],
   "members": [
     {
@@ -165,6 +165,13 @@
       "historia": "Eu não sou senhor do tempo, mas eu sei que vai chover\nMe sinto muito bem quando fico com você\nEu tenho habilidade de fazer histórias tristes\nVirarem melodia, eu vou vivendo o dia-a-dia\nNa paz, na moral, na humilde, busco só sabedoria\nAprendendo todo dia, me espelho em você\nCorro junto com você, (vivo junto com você)\n(Faço tudo por você)\nSeguindo em frente com fé e atenção\nContinuo na missão, continuo por você e por mim\nPorque quando a casa cai não dá pra fraquejar\nQuem é guerreiro 'tá ligado que guerreiro é assim\nO tempo passa e um dia a gente aprende\nHoje eu sei realmente o que faz a minha mente\nEu vi o tempo passar, vi pouca coisa mudar\nEntão tomei um caminho diferente\nTanta gente equivocada faz mau uso da palavra\nFalam, falam o tempo todo, mas não tem nada a dizer\nMas eu tenho um santo forte e é incrível a minha sorte\nAgradeço todo tempo ter encontrado vocês\nO tempo é rei, a vida é uma lição\nE um dia a gente cresce e conhece nossa essência\nE ganha experiência e aprende o que é raiz\nEntão cria consciência\nTem gente que reclama da vida o tempo todo\nMas a lei da vida é quem dita o fim do jogo\nEu vi de perto o que neguinho é capaz por dinheiro\nEu conheci o próprio lobo na pele de um cordeiro\nInfelizmente a gente tem que 'tá ligado o tempo inteiro\nLigado nos pilantras e também nos bagunceiro'\nE a gente se pergunta por que a vida é assim\nÉ difícil pra você e é difícil pra mim\nEu não sou senhor do tempo, mas eu sei que vai chover\nVai, canta, canta aeh São Paulo!\n(Eu tenho habilidade de fazer histórias tristes)\nVirarem melodia, eu vou vivendo o dia-a-dia\nNa paz, na moral, na humilde, busco só sabedoria\nAprendendo todo dia, (me espelho em você)\n(Corro junto com você, vivo junto com você)\nVem, vem, vem!\nVivendo nesse mundo louco hoje só na brisa\nViver pra ser melhor, também é um jeito de levar a vida\nO tempo passa e um dia a gente aprende\nHoje eu sei realmente o que faz a minha mente\nEu vi o tempo passar, vi pouca coisa mudar\nEntão tomei um caminho diferente\nTanta gente eq",
       "amigos": [
         "Neiff e mytae"
+      ],
+      "musicas": [
+        {
+          "titulo": "Lugar ao Sol",
+          "artista": "Charlie Brown Jr",
+          "url": "https://youtu.be/DRhEueqE7Uw?is=1JsuYOK3BSZX5mzv"
+        }
       ]
     },
     {
