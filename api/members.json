@@ -1,5 +1,5 @@
 {
-  "versao": 71,
+  "versao": 74,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,9 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:36:23 · Hanna: /campo",
-    "10/12/2026, 20:37:32 · Hanna: /fotoextra",
-    "10/12/2026, 20:38:25 · enzo: /bio",
     "10/12/2026, 20:40:53 · enzo: /campo",
     "10/12/2026, 20:41:01 · Anderson: /portfolio",
     "10/12/2026, 20:41:30 · Zica: /campo",
@@ -38,7 +35,10 @@
     "10/12/2026, 21:10:26 · Mytae: /campo",
     "10/12/2026, 21:10:40 · Mytae: /campo",
     "10/12/2026, 21:11:12 · Raffa: /campo",
-    "10/12/2026, 21:11:50 · Mytae: /cargo"
+    "10/12/2026, 21:11:50 · Mytae: /cargo",
+    "10/12/2026, 21:14:23 · Mytae: /campo",
+    "10/12/2026, 21:15:49 · Jyz: /campo",
+    "10/12/2026, 21:16:13 · Mikaely: /campo"
   ],
   "members": [
     {
@@ -106,7 +106,12 @@
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
-      "campos": [],
+      "campos": [
+        {
+          "chave": "Signo",
+          "valor": "Capricórnio"
+        }
+      ],
       "secoes": [],
       "foto": "fotos/55263d22e53817c4.jpg",
       "exemplo": false
@@ -158,7 +163,12 @@
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
-      "campos": [],
+      "campos": [
+        {
+          "chave": "Signo",
+          "valor": "virgem"
+        }
+      ],
       "secoes": [
         {
           "titulo": "Galeria",
@@ -358,7 +368,7 @@
       "campos": [
         {
           "chave": "Signo",
-          "valor": "virgem"
+          "valor": "Áries"
         }
       ],
       "secoes": [
