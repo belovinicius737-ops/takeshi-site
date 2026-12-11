@@ -1,5 +1,5 @@
 {
-  "versao": 67,
+  "versao": 71,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,10 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:28:58 · alien: /rede",
-    "10/12/2026, 20:32:40 · Raffa: /portfolio",
-    "10/12/2026, 20:34:35 · Mytae: /portfolio",
-    "10/12/2026, 20:35:41 · Hanna: /bio",
     "10/12/2026, 20:36:23 · Hanna: /campo",
     "10/12/2026, 20:37:32 · Hanna: /fotoextra",
     "10/12/2026, 20:38:25 · enzo: /bio",
@@ -38,7 +34,11 @@
     "10/12/2026, 21:04:05 · Mytae: /bio",
     "10/12/2026, 21:05:28 · Raffa: /bio",
     "10/12/2026, 21:06:15 · Mytae: /fotoextra",
-    "10/12/2026, 21:07:46 · Jyz: /bio"
+    "10/12/2026, 21:07:46 · Jyz: /bio",
+    "10/12/2026, 21:10:26 · Mytae: /campo",
+    "10/12/2026, 21:10:40 · Mytae: /campo",
+    "10/12/2026, 21:11:12 · Raffa: /campo",
+    "10/12/2026, 21:11:50 · Mytae: /cargo"
   ],
   "members": [
     {
@@ -298,7 +298,12 @@
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
-      "campos": [],
+      "campos": [
+        {
+          "chave": "Signo",
+          "valor": "Peixes"
+        }
+      ],
       "secoes": [
         {
           "titulo": "Galeria",
@@ -345,12 +350,17 @@
     {
       "id": "mytae",
       "nome": "Mytae",
-      "cargo": "Membro",
+      "cargo": "admin",
       "bio": "Filha da insubmissão, símbolo da autonomia e da recusa em ajoelhar-se diante de uma autoridade imposta. Nem toda criação nasceu para obedecer.",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
-      "campos": [],
+      "campos": [
+        {
+          "chave": "Signo",
+          "valor": "virgem"
+        }
+      ],
       "secoes": [
         {
           "titulo": "Galeria",
