@@ -1,5 +1,5 @@
 {
-  "versao": 78,
+  "versao": 79,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,7 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 20:43:13 · Anderson: /campo",
     "10/12/2026, 20:49:53 · Anderson: /portfolio",
     "10/12/2026, 20:51:36 · Portfólio removido: Mytae",
     "10/12/2026, 20:51:58 · Zica: /rede",
@@ -38,7 +37,8 @@
     "10/12/2026, 21:18:34 · Jyz: /rede",
     "10/12/2026, 21:25:55 · tsunami: /portfolio",
     "11/12/2026, 02:04:35 · Luan: /portfolio",
-    "11/12/2026, 02:06:51 · Ru4n: /portfolio"
+    "11/12/2026, 02:06:51 · Ru4n: /portfolio",
+    "11/12/2026, 02:08:38 · Ru4n: /bio"
   ],
   "members": [
     {
@@ -431,7 +431,7 @@
       "id": "ru4n",
       "nome": "Ru4n",
       "cargo": "Membro",
-      "bio": "",
+      "bio": "Ru4nspleen, 𓇢𓆸𝒷𝑒𝓎𝑜𝓃𝒹 𝓌𝒽𝒶𝓉 𝒾𝓈 𝓈𝑒𝑒𝓃",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [],
