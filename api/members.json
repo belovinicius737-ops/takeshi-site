@@ -1,5 +1,5 @@
 {
-  "versao": 92,
+  "versao": 93,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,7 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 21:03:24 · Diego: /portfolio",
     "10/12/2026, 21:04:05 · Mytae: /bio",
     "10/12/2026, 21:05:28 · Raffa: /bio",
     "10/12/2026, 21:06:15 · Mytae: /fotoextra",
@@ -38,7 +37,8 @@
     "11/12/2026, 02:28:12 · Mikaely: /rede",
     "11/12/2026, 02:30:13 · Hanna: /musica",
     "11/12/2026, 02:31:38 · Hanna: /gosta",
-    "11/12/2026, 02:32:13 · Hanna: /conquista"
+    "11/12/2026, 02:32:13 · Hanna: /conquista",
+    "11/12/2026, 02:54:46 · Mikaely: /rede"
   ],
   "members": [
     {
@@ -109,6 +109,10 @@
         {
           "tipo": "Instagram",
           "url": "https://www.instagram.com/_indiazinha0.7?avpt=MWo0OTFlODZyeG1xNw=="
+        },
+        {
+          "tipo": "Spotify",
+          "url": "https://open.spotify.com/user/31ofcmamhhorkt2zwhhormtascpy?si=SJ6_1a5EQqqGpUxiewNc-g&utm_source=copy-link&sci=spotify%3Acard-config%3A3bj1cStQuIIN130H313aHK"
         }
       ],
       "campos": [
