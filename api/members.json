@@ -1,5 +1,5 @@
 {
-  "versao": 102,
+  "versao": 103,
   "site": {
     "nome": "Os ++ de cg",
     "slogan": "Onde o grupo vira lenda",
@@ -9,7 +9,6 @@
     "fundo": "mar"
   },
   "feed": [
-    "10/12/2026, 21:15:49 · Jyz: /campo",
     "10/12/2026, 21:16:13 · Mikaely: /campo",
     "10/12/2026, 21:18:34 · Jyz: /rede",
     "10/12/2026, 21:25:55 · tsunami: /portfolio",
@@ -38,7 +37,8 @@
     "11/12/2026, 20:08:14 · Jyz: /fotoextra",
     "11/12/2026, 20:08:53 · Jyz: /fotoextra",
     "11/12/2026, 21:35:40 · Jyz: /fotoextra",
-    "11/12/2026, 23:10:22 · Jyz: /fotoextra"
+    "11/12/2026, 23:10:22 · Jyz: /fotoextra",
+    "11/12/2026, 23:33:52 · Jyz: /bio"
   ],
   "members": [
     {
@@ -205,7 +205,7 @@
       "id": "jyz",
       "nome": "Jyz",
       "cargo": "admin",
-      "bio": "Enquanto os anjos puderem voar, os demônios serão livres para andar sobre a terra. E os humanos os culparão pelos pecados que eles mesmos cometem. O céu observa, o inferno ri, e o homem finge ser inocente.",
+      "bio": "ganhando ou perdendo, prefiro ficar chapado do que morrer com meu própria veneno.",
       "cor": "#ff2a2a",
       "tags": [],
       "links": [
